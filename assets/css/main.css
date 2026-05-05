@@ -1,0 +1,254 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #24382f;
+    background: #f2f8f3;
+    line-height: 1.6;
+}
+
+.site-header {
+    background: rgba(250, 253, 249, 0.96);
+    border-bottom: 1px solid #dce9dd;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.navbar {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 18px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    font-weight: 700;
+    color: #173b2c;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #4a6256;
+    text-decoration: none;
+    font-weight: 600;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.nav-links a:hover,
+.brand:hover {
+    color: #2f855a;
+}
+
+.nav-links a:hover {
+    border-bottom-color: #2f855a;
+}
+
+.page {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 56px 24px;
+}
+
+.hero {
+    text-align: center;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 72px 32px;
+    background: linear-gradient(180deg, #ffffff 0%, #e8f6ec 100%);
+    border: 1px solid #dce9dd;
+    border-radius: 8px;
+    box-shadow: 0 18px 40px rgba(32, 84, 58, 0.08);
+    animation: fadeInUp 0.6s ease both;
+}
+
+.section-heading {
+    text-align: center;
+    padding: 36px 0 44px;
+    animation: fadeInUp 0.6s ease both;
+}
+
+.eyebrow {
+    margin: 0 0 10px;
+    color: #2f855a;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 0.82rem;
+}
+
+h1,
+h2 {
+    margin-top: 0;
+    color: #173b2c;
+}
+
+h1 {
+    margin-bottom: 16px;
+    font-size: 3.35rem;
+    line-height: 1.1;
+}
+
+.intro {
+    max-width: 620px;
+    margin: 0 auto 28px;
+    font-size: 1.15rem;
+    color: #526b5d;
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 22px;
+    color: #ffffff;
+    background: #2f855a;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.gradient-button {
+    background: linear-gradient(135deg, #2f855a, #74c69d);
+    box-shadow: 0 12px 24px rgba(47, 133, 90, 0.22);
+}
+
+.button:hover {
+    background: #276749;
+    transform: translateY(-2px);
+}
+
+.gradient-button:hover {
+    background: linear-gradient(135deg, #276749, #52b788);
+}
+
+.content-section {
+    max-width: 760px;
+    margin: 32px auto 0;
+    padding: 32px;
+    background: #fffefa;
+    border: 1px solid #dce9dd;
+    border-radius: 8px;
+    box-shadow: 0 12px 28px rgba(32, 84, 58, 0.05);
+    animation: fadeInUp 0.7s ease both;
+}
+
+.content-section p {
+    margin: 0 0 14px;
+    color: #526b5d;
+}
+
+.content-section p:last-child {
+    margin-bottom: 0;
+}
+
+.section-title {
+    margin-bottom: 18px;
+    font-size: 1.6rem;
+    text-align: center;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.project-card {
+    padding: 28px;
+    background: #fffefa;
+    border: 1px solid #dce9dd;
+    border-radius: 8px;
+    box-shadow: 0 10px 24px rgba(32, 84, 58, 0.05);
+    animation: fadeInUp 0.6s ease both;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.project-card:nth-child(2) {
+    animation-delay: 0.08s;
+}
+
+.project-card:nth-child(3) {
+    animation-delay: 0.16s;
+}
+
+.project-card:hover {
+    border-color: #9fd8b4;
+    box-shadow: 0 18px 36px rgba(32, 84, 58, 0.11);
+    transform: translateY(-4px);
+}
+
+.project-card h2 {
+    margin-bottom: 12px;
+    font-size: 1.25rem;
+}
+
+.project-card p {
+    margin: 0 0 12px;
+    color: #526b5d;
+}
+
+.project-card p:last-child {
+    margin-bottom: 0;
+}
+
+.site-footer {
+    margin-top: 24px;
+    padding: 24px;
+    text-align: center;
+    background: #fffefa;
+    border-top: 1px solid #dce9dd;
+    color: #668072;
+    font-size: 0.9rem;
+}
+
+.site-footer p {
+    margin: 0;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 760px) {
+    .navbar,
+    .nav-links {
+        flex-direction: column;
+    }
+
+    .navbar {
+        gap: 12px;
+    }
+
+    h1 {
+        font-size: 2.25rem;
+    }
+
+    .hero {
+        padding: 52px 22px;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+}
